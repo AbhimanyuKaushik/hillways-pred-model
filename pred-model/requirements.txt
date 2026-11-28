@@ -5,3 +5,4 @@ numpy
 joblib
 scikit-learn==1.6.1
 pydantic>=2.0,<3.0
+xgboost
