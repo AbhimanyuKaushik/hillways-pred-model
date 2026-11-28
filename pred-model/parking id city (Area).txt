@@ -1,0 +1,38 @@
+parking id/ city (Area)  
+
+total space (same values all data just add parking it has all data for it)
+
+vehicle type: "Car" (give list)
+
+month (calculate by given date)
+
+season
+
+is weekend
+
+is holiday
+
+weather = (should be Enter)
+
+temp = (should be Enter)/ can be taken by online data
+
+local event = (should be Enter)
+
+traffic = (should be Enter)
+
+parking fee = does not needed can take automatically from previous data
+
+security rating:  random automatically
+
+cctv available: random automatically
+
+lighting available : random automatically
+
+hour : automatically
+
+day : automatically
+
+weekday number: automatically
+
+year : automatically
+
